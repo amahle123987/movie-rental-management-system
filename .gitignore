@@ -1,0 +1,27 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ (in case you switch later)
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Real database credentials — never commit this
+src/main/resources/db.properties
+
+# Logs
+*.log
